@@ -1,3 +1,8 @@
+## RABBITMQ TEST
+35.000 Messages | 8 Consumers
+-rw-rw-r-- 1 imaderakateja imaderakateja 11414 Nov  3 17:35 myfile_0.txt
+-rw-rw-r-- 1 imaderakateja imaderakateja 11414 Nov  3 17:36 myfile_34999.txt
+
 ## RABBITMQ BENCHMARK
 
 10.000 Messages
