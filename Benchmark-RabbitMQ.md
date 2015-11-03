@@ -10,7 +10,7 @@ Used supervisord for watching messages
 
 1 Producer | 2 Consumers
 
-Time Start : 06:38:07 | Time Finished : 06:49:00
+Time Start : 06:38:07am | Time Finished : 06:49:00am
 
 ### TEST #2
 
