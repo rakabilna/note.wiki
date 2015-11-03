@@ -31,3 +31,10 @@ Time Start :07:09:53am  | Time Finished : 07:21:15am => 11 minutes
 -rw-rw-r-- 1 imaderakateja imaderakateja 4 Nov  3 14:50 myfile_0.txt
 
 -rw-rw-r-- 1 imaderakateja imaderakateja 4 Nov  3 15:01 myfile_9999.txt
+
+### TEST #3B
+1 Producer | 4 Consumers
+
+-rw-rw-r-- 1 imaderakateja imaderakateja 4 Nov  3 15:06 myfile_0.txt
+
+-rw-rw-r-- 1 imaderakateja imaderakateja 4 Nov  3 15:18 myfile_9999.txt
