@@ -32,4 +32,5 @@ brew install jmeter
 2. Don't use GUI test on actual test. Just use it on test development/debugging.
 
 ### Non GUI Load Testing
+0. Using Apache Ant (Please googling at the moment) :)
 1. Using Apache Maven (https://github.com/jmeter-maven-plugin/jmeter-maven-plugin)
