@@ -35,3 +35,4 @@ brew install jmeter
 0. Using Apache Ant (Please googling at the moment) :)
 1. Using Apache Maven (https://github.com/jmeter-maven-plugin/jmeter-maven-plugin)
 2. Using Java code (Googling also)
+3. Using command line `jmeter -n -t test.jmx`
