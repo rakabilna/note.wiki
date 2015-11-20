@@ -1,8 +1,16 @@
 ## JMeter, Load testing
 
 ### Installation
-1. Ubuntu/Debian => sudo apt-get install jmeter
-2. OSX (Homebrew) => brew install jmeter
+1. Ubuntu/Debian
+
+```
+sudo apt-get install jmeter
+```
+
+2. OSX (Homebrew)
+```
+brew install jmeter
+```
 
 ### Learning Resources
 1. http://jmeter.apache.org/usermanual/get-started.html (Get Started JMeter)
