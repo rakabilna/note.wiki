@@ -1,1 +1,1 @@
-Welcome to the note wiki!
+Welcome to my dirty mind.
