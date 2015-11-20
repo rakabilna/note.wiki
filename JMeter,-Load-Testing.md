@@ -48,3 +48,5 @@ Here's the sort explanation about jmeter report:
 - Throughput, how many requests per seconds does your server handle
 - KB/s - self explanatory
 - Avg. Bytes, average response size
+
+Visualizing JMeter .jtl Files Viewed as An .xsl Stylesheet (https://blazemeter.com/blog/visualize-jmeter-jtl-files-viewed-xsl-stylesheet)
