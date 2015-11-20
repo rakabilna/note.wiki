@@ -36,3 +36,15 @@ brew install jmeter
 1. Using Apache Maven (https://github.com/jmeter-maven-plugin/jmeter-maven-plugin)
 2. Using Java code (Googling also)
 3. Using command line `jmeter -n -t test.jmx`
+
+### Report File
+
+Here's the sort explanation about jmeter report:
+- Sampler, number of requests sent
+- Avg, an arithmetic mean for all response (sum of all times/count)
+- Min, Minimal response time (ms)
+- Max, Maximum response time (ms)
+- Error rate, percentage of failed tests
+- Throughput, how many requests per seconds does your server handle
+- KB/s - self explanatory
+- Avg. Bytes, average response size
