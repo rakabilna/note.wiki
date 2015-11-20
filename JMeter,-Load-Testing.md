@@ -23,6 +23,7 @@ brew install jmeter
 
 ### QA (Stackoverflow)
 1. How to dynamic set cookie value in jmeter (http://stackoverflow.com/questions/7885843/how-to-dynamic-set-cookie-value-in-jmeter)
+2. Running JMeter testplan in non GUI (http://stackoverflow.com/questions/22938793/running-jmeter-testplan-in-non-gui-mode)
 
 ### Best Practices
 1. Don't test your production server. Test your staging.
