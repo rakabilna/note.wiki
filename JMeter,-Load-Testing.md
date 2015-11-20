@@ -24,4 +24,4 @@ brew install jmeter
 1. How to dynamic set cookie value in jmeter (http://stackoverflow.com/questions/7885843/how-to-dynamic-set-cookie-value-in-jmeter)
 
 ### Best Practices
-1. Test your staging server (DON'T TEST YOUR PRODUCTION SERVER)
+1. Don't test your production server. Test your staging.
