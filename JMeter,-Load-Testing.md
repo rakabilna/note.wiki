@@ -13,9 +13,10 @@ brew install jmeter
 ```
 
 ### Learning Resources
-1. http://jmeter.apache.org/usermanual/get-started.html (Get Started JMeter)
-2. http://jmeter.apache.org/usermanual/build-web-test-plan.html ( Build Web Test Plan)
-3. http://jmeter.apache.org/usermanual/component_reference.html (Component Reference)
+1. Get Started JMeter (http://jmeter.apache.org/usermanual/get-started.html)
+2. Build Test Plan (http://jmeter.apache.org/usermanual/build-web-test-plan.html)
+3. Component Reference (http://jmeter.apache.org/usermanual/component_reference.html)
+4. Best Practice from JMeter (http://jmeter.apache.org/usermanual/best-practices.html)
  
 ### QA (Stackexchange)
 1. Performance tool for scripting HTTP requests dynamically (http://sqa.stackexchange.com/questions/12618/performance-tool-for-scripting-http-requests-dynamically)
