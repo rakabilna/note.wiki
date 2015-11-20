@@ -18,6 +18,7 @@ brew install jmeter
 3. Component Reference (http://jmeter.apache.org/usermanual/component_reference.html)
 4. Best Practice from JMeter (http://jmeter.apache.org/usermanual/best-practices.html)
 5. Five Ways To Launch a JMeter Test without Using the JMeter GUI (https://blazemeter.com/blog/5-ways-launch-jmeter-test-without-using-jmeter-gui)
+6. Load Testing with JMeter (https://www.digitalocean.com/community/tutorial_series/load-testing-with-apache-jmeter)
  
 ### QA (Stackexchange)
 1. Performance tool for scripting HTTP requests dynamically (http://sqa.stackexchange.com/questions/12618/performance-tool-for-scripting-http-requests-dynamically)
