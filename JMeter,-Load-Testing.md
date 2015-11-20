@@ -30,3 +30,6 @@ brew install jmeter
 ### Best Practices
 1. Don't test your production server. Test your staging.
 2. Don't use GUI test on actual test. Just use it on test development/debugging.
+
+### Non GUI Load Testing
+1. Using Apache Maven (https://github.com/jmeter-maven-plugin/jmeter-maven-plugin)
