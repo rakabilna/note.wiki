@@ -34,7 +34,7 @@ brew install jmeter
 ### Non GUI Load Testing
 0. Using Apache Ant (http://www.programmerplanet.org/projects/jmeter-ant-task/)
 1. Using Apache Maven (https://github.com/jmeter-maven-plugin/jmeter-maven-plugin)
-2. Using Java code (Googling also)
+2. Using Java code (http://stackoverflow.com/questions/19147235/how-to-create-and-run-apache-jmeter-test-scripts-from-a-java-program)
 3. Using command line `jmeter -n -t test.jmx`
 
 ### Report File
