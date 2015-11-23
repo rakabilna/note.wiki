@@ -28,8 +28,9 @@ brew install jmeter
 1. Running JMeter testplan in non GUI (http://stackoverflow.com/questions/22938793/running-jmeter-testplan-in-non-gui-mode)
 
 ### Best Practices
-0. Don't test your production server. Test your staging.
-1. Don't use GUI test on actual test. Just use it on test development/debugging.
+0. Understand your application flow.
+1. Don't test your production server. Test your staging.
+2. Don't use GUI test on actual test. Just use it on test development/debugging.
 
 ### Non GUI Load Testing
 0. Using Apache Ant (http://www.programmerplanet.org/projects/jmeter-ant-task/)
