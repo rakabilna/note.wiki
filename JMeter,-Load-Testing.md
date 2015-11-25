@@ -20,7 +20,7 @@ brew install jmeter
 4. Five Ways To Launch a JMeter Test without Using the JMeter GUI (https://blazemeter.com/blog/5-ways-launch-jmeter-test-without-using-jmeter-gui)
 5. Load Testing with JMeter (https://www.digitalocean.com/community/tutorial_series/load-testing-with-apache-jmeter)
 6. How to use a CSV file with JMeter (http://ivetetecedor.com/how-to-use-a-csv-file-with-jmeter/)
-7. Load testing with JMeter (https://lincolnloop.com/blog/load-testing-jmeter-part-1-getting-started)
+7. Load testing with JMeter (https://lincolnloop.com/blog/search/?q=JMeter)
  
 ### QA (Stackexchange)
 0. Performance tool for scripting HTTP requests dynamically (http://sqa.stackexchange.com/questions/12618/performance-tool-for-scripting-http-requests-dynamically)
