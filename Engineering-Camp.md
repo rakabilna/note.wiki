@@ -2,7 +2,7 @@
 
 ### Introduction
 
-Provide high quality engineering training for student/fresh graduate. 
+Provide high quality tech training for student/fresh graduate. 
 
 ### Background
 
