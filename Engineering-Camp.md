@@ -13,6 +13,13 @@ It's difficult to find good engineer in Indonesia, and we (tech companies) do wa
 1. Provide tech training for fresh graduate 
 2. Provide tech training on recruitment process (for 3 months)
 
+### Topics
+1. Algorithm & Data structure
+2. Design pattern
+3. Software design/ architecture
+4. Git
+5. Regex
+
 ### Example of Engineering Camp
 
 1. CodeAstra (codeastra.com)
