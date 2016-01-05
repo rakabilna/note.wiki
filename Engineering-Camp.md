@@ -11,7 +11,7 @@ It's difficult to find good engineer in Indonesia, and we (tech companies) do wa
 ### Solutions
 
 1. Provide tech training for fresh graduate 
-2. Provide tech training on recruitment process
+2. Provide tech training on recruitment process (for 3 months)
 
 ### Example of Engineering Camp
 
